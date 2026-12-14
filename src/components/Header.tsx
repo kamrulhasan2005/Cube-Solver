@@ -107,21 +107,21 @@ export const Header: React.FC = () => {
             : 'bg-white/95 border-slate-200 text-slate-900'
         }`}
       >
-        <div className="max-w-7xl mx-auto px-3 sm:px-6">
-          <div className="h-14 flex items-center justify-between gap-2 sm:gap-3">
+        <div className="max-w-7xl mx-auto px-2 sm:px-6">
+          <div className="h-12 sm:h-14 flex items-center justify-between gap-1.5 sm:gap-3">
             {/* Brand Logo */}
             <button
               type="button"
               onClick={() => setActiveTab('home')}
-              className="flex items-center gap-2.5 shrink-0 group"
+              className="flex items-center gap-1.5 sm:gap-2.5 shrink-0 group min-w-0"
             >
               <img
                 src="/logo.svg"
                 alt="Cube Solver logo"
-                className="w-9 h-9 rounded-xl shadow-sm ring-1 ring-white/10 group-hover:scale-105 transition-transform"
+                className="w-7 h-7 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl shadow-sm ring-1 ring-white/10 group-hover:scale-105 transition-transform shrink-0"
               />
               <div className="text-left">
-                <div className="font-display font-bold tracking-tight text-base sm:text-lg leading-none flex items-center gap-1.5">
+                <div className="font-display font-bold tracking-tight text-sm sm:text-lg leading-none flex items-center gap-1">
                   <span className={isDark ? 'text-white' : 'text-slate-900'}>Cube</span>
                   <span className="text-blue-500">Solver</span>
                 </div>
@@ -137,7 +137,7 @@ export const Header: React.FC = () => {
 
             {/* Segmented Cube Size Selector */}
             <div
-              className={`flex items-center p-0.5 rounded-xl border ${
+              className={`flex items-center p-0.5 rounded-lg sm:rounded-xl border shrink-0 ${
                 isDark ? 'bg-[#111c33] border-[#253659]' : 'bg-slate-100 border-slate-200'
               }`}
             >
@@ -148,7 +148,7 @@ export const Header: React.FC = () => {
                     key={sz}
                     type="button"
                     onClick={() => setCubeSize(sz)}
-                    className={`px-2 sm:px-2.5 py-1 rounded-lg font-mono text-xs font-semibold transition ${
+                    className={`px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-md sm:rounded-lg font-mono text-[11px] sm:text-xs font-semibold transition ${
                       active
                         ? 'bg-blue-600 text-white shadow-sm'
                         : isDark
@@ -163,12 +163,12 @@ export const Header: React.FC = () => {
             </div>
 
             {/* Right Controls */}
-            <div className="flex items-center gap-1.5">
+            <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
               {!isInstalled ? (
                 <button
                   type="button"
                   onClick={handleInstallClick}
-                  className="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm flex items-center gap-1.5 transition"
+                  className="p-1.5 sm:px-2.5 sm:py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm flex items-center gap-1.5 transition"
                   title={t.pwa.installBtn}
                 >
                   <Download className="w-3.5 h-3.5" />
@@ -192,15 +192,15 @@ export const Header: React.FC = () => {
                 onClick={() =>
                   updateSettings({ language: settings.language === 'en' ? 'bn' : 'en' })
                 }
-                className={`px-2.5 py-1.5 rounded-lg text-xs font-semibold border flex items-center gap-1.5 transition ${
+                className={`px-1.5 sm:px-2.5 py-1 sm:py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold border flex items-center gap-1 sm:gap-1.5 transition ${
                   isDark
                     ? 'bg-[#111c33] border-[#253659] text-slate-200 hover:border-blue-400/50'
                     : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50'
                 }`}
                 title="Toggle English / বাংলা"
               >
-                <Languages className="w-3.5 h-3.5 text-blue-400" />
-                <span>{settings.language === 'en' ? 'বাংলা' : 'EN'}</span>
+                <Languages className="w-3.5 h-3.5 text-blue-400 hidden sm:inline" />
+                <span>{settings.language === 'en' ? 'বাং' : 'EN'}</span>
               </button>
 
               <button
@@ -213,7 +213,7 @@ export const Header: React.FC = () => {
                 }`}
                 aria-label="Toggle theme"
               >
-                {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+                {isDark ? <Sun className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> : <Moon className="w-3.5 h-3.5 sm:w-4 sm:h-4" />}
               </button>
 
               <button
@@ -226,13 +226,13 @@ export const Header: React.FC = () => {
                 }`}
                 aria-label="Settings"
               >
-                <Settings className="w-4 h-4" />
+                <Settings className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
               </button>
             </div>
           </div>
 
           {/* Navigation Bar */}
-          <nav className="flex items-center gap-1 pb-2 overflow-x-auto no-scrollbar">
+          <nav className="flex items-center gap-1 pb-1.5 overflow-x-auto no-scrollbar">
             {navItems.map((item) => {
               const active = activeTab === item.id;
               return (

@@ -154,11 +154,11 @@ export const PracticeView: React.FC = () => {
         </div>
       </div>
 
-      <div className="grid lg:grid-cols-12 gap-6 items-start">
+      <div className="grid lg:grid-cols-12 gap-4 sm:gap-6 items-start">
         {/* 3D Practice Cube */}
-        <div className="lg:col-span-6 space-y-4">
+        <div className="contents lg:block lg:col-span-6 lg:space-y-4">
           <div
-            className={`relative h-[340px] sm:h-[400px] rounded-2xl border overflow-hidden ${
+            className={`relative mobile-cube-sticky h-[230px] sm:h-[340px] lg:h-[400px] rounded-2xl border overflow-hidden shadow-md lg:shadow-none ${
               isDark
                 ? 'bg-[#0b1120] border-[#253659]'
                 : 'bg-slate-100 border-slate-200 shadow-sm'

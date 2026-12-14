@@ -48,3 +48,17 @@
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+@media (max-width: 1023px) and (min-height: 580px) {
+  .mobile-cube-sticky {
+    position: sticky;
+    top: 84px;
+    z-index: 30;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) and (min-height: 580px) {
+  .mobile-cube-sticky {
+    top: 94px;
+  }
+}

@@ -486,11 +486,11 @@ export const TutorialView: React.FC = () => {
       </div>
 
       {/* Main Layout */}
-      <div className="grid lg:grid-cols-12 gap-6 items-start">
+      <div className="grid lg:grid-cols-12 gap-4 sm:gap-6 items-start">
         {/* Left: Sticky 3D Demonstration Cube + Sequence Stepper + Notation */}
-        <div className="lg:col-span-5 space-y-4 lg:sticky lg:top-24">
+        <div className="contents lg:block lg:col-span-5 lg:space-y-4 lg:sticky lg:top-24">
           <div
-            className={`relative h-[320px] sm:h-[360px] rounded-2xl border overflow-hidden ${
+            className={`relative mobile-cube-sticky h-[225px] sm:h-[320px] lg:h-[360px] rounded-2xl border overflow-hidden shadow-md lg:shadow-none ${
               isDark
                 ? 'bg-[#0b1120] border-[#253659]'
                 : 'bg-slate-100 border-slate-200 shadow-sm'
