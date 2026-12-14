@@ -127,7 +127,7 @@ export const SolverWorkspace: React.FC = () => {
       setIsPlaying(false);
       return;
     }
-    const intervalMs = Math.max(220, 620 / Math.max(0.25, settings.animationSpeed));
+    const intervalMs = Math.max(320, 1050 / Math.max(0.25, settings.animationSpeed));
     const timer = window.setTimeout(() => {
       nextStep();
     }, intervalMs);

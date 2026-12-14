@@ -89,9 +89,9 @@ export const PracticeView: React.FC = () => {
       setPendingAnim({ id: nextId, notation: m });
       setLastMove(m);
       setDemoQueue(rest);
-    }, 450);
+    }, Math.max(380, 900 / Math.max(0.25, settings.animationSpeed)));
     return () => window.clearTimeout(timer);
-  }, [demoQueue, cubeSize, animSeq]);
+  }, [demoQueue, cubeSize, animSeq, settings.animationSpeed]);
 
   const execMove = (notation: string) => {
     setPracticeState((s) => applyMove(s, notation, cubeSize));

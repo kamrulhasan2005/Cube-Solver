@@ -137,7 +137,7 @@ export async function clearSolveHistory(): Promise<void> {
 export const DEFAULT_SETTINGS: AppSettings = {
   theme: 'dark',
   language: 'en',
-  animationSpeed: 1.2,
+  animationSpeed: 1.0,
   defaultSolverMode: 'auto',
   inspectionEnabled: false,
   inspectionSeconds: 15,

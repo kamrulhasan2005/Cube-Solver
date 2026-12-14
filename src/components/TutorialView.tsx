@@ -398,9 +398,9 @@ export const TutorialView: React.FC = () => {
       });
       setActiveNotation(m);
       setSeqIndex((i) => i + 1);
-    }, 520);
+    }, Math.max(420, 950 / Math.max(0.25, settings.animationSpeed)));
     return () => window.clearTimeout(timer);
-  }, [isAutoPlaying, seqIndex, activeSeq, selectedSize]);
+  }, [isAutoPlaying, seqIndex, activeSeq, selectedSize, settings.animationSpeed]);
 
   const runSingleDemo = (notation: string) => {
     setIsAutoPlaying(false);

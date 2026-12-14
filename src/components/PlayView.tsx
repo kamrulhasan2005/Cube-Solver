@@ -117,7 +117,7 @@ export const PlayView: React.FC = () => {
       if (rest.length === 0) {
         setArmed(true);
       }
-    }, 150);
+    }, 240);
     return () => window.clearTimeout(timer);
   }, [scrambleQueue, cubeSize]);
 
@@ -377,7 +377,7 @@ export const PlayView: React.FC = () => {
               size={cubeSize}
               state={playState}
               pendingAnimation={pendingAnim}
-              animationSpeed={Math.max(1.5, settings.animationSpeed)}
+              animationSpeed={scrambleQueue.length > 0 ? Math.max(1.8, settings.animationSpeed) : settings.animationSpeed}
               enableSwipeTurns={swipeTurns}
               onSwipeMove={(notation) => executeManualMove(notation)}
             />

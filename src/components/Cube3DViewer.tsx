@@ -763,14 +763,14 @@ export const Cube3DViewer: React.FC<Cube3DViewerProps> = ({
           pivot.attach(c.group);
         }
 
-        const baseMs = parsed.turns === 2 ? 360 : 250;
+        const baseMs = parsed.turns === 2 ? 780 : 540;
         activeAnimRef.current = {
           pivot,
           cubies: movingCubies,
           axis: parsed.axis,
           targetAngle: parsed.direction * parsed.turns * (Math.PI / 2),
           startTime: performance.now(),
-          durationMs: Math.max(90, baseMs / Math.max(0.4, speedRef.current)),
+          durationMs: Math.max(120, baseMs / Math.max(0.25, speedRef.current)),
         };
         return;
       }
