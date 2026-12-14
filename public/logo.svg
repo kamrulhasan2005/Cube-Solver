@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- App Icon Rounded Background -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="6" y="6" width="500" height="500" rx="106" fill="none" stroke="#334155" stroke-width="4"/>
+
+  <!-- Isometric 3D Rubik's Cube Center (256, 256) -->
+  <!-- Dark Cube Core -->
+  <polygon points="256,92 406,178 406,348 256,434 106,348 106,178" fill="#0B1120" stroke="#020617" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- Top Face (White + Yellow + Blue tiles) -->
+  <!-- Row 0 -->
+  <polygon points="256,108 298,132 256,156 214,132" fill="#F8FAFC"/>
+  <polygon points="306,137 348,161 306,185 264,161" fill="#FACC15"/>
+  <!-- Left & Right Top corners -->
+  <polygon points="206,137 248,161 206,185 164,161" fill="#F8FAFC"/>
+  <polygon points="356,166 394,187 356,209 314,187" fill="#3B82F6"/>
+  <polygon points="256,166 298,190 256,214 214,190" fill="#FACC15"/>
+  <polygon points="156,166 198,190 156,214 118,190" fill="#3B82F6"/>
+  <polygon points="306,195 348,219 306,243 264,219" fill="#F8FAFC"/>
+  <polygon points="206,195 248,219 206,243 164,219" fill="#F8FAFC"/>
+  <polygon points="256,224 298,248 256,272 214,248" fill="#FACC15"/>
+
+  <!-- Left Face (Green & Orange) -->
+  <polygon points="116,198 156,221 156,267 116,244" fill="#16A34A"/>
+  <polygon points="164,226 204,249 204,295 164,272" fill="#F97316"/>
+  <polygon points="212,254 248,275 248,321 212,300" fill="#16A34A"/>
+
+  <polygon points="116,253 156,276 156,322 116,299" fill="#F97316"/>
+  <polygon points="164,281 204,304 204,350 164,327" fill="#16A34A"/>
+  <polygon points="212,309 248,330 248,376 212,355" fill="#16A34A"/>
+
+  <polygon points="116,308 156,331 156,374 116,351" fill="#16A34A"/>
+  <polygon points="164,336 204,359 204,402 164,379" fill="#F97316"/>
+  <polygon points="212,364 248,385 248,425 212,404" fill="#FACC15"/>
+
+  <!-- Right Face (Red & Blue) -->
+  <polygon points="396,198 356,221 356,267 396,244" fill="#EF4444"/>
+  <polygon points="348,226 308,249 308,295 348,272" fill="#2563EB"/>
+  <polygon points="300,254 264,275 264,321 300,300" fill="#EF4444"/>
+
+  <polygon points="396,253 356,276 356,322 396,299" fill="#EF4444"/>
+  <polygon points="348,281 308,304 308,350 348,327" fill="#EF4444"/>
+  <polygon points="300,309 264,330 264,376 300,355" fill="#2563EB"/>
+
+  <polygon points="396,308 356,331 356,374 396,351" fill="#2563EB"/>
+  <polygon points="348,336 308,359 308,402 348,379" fill="#EF4444"/>
+  <polygon points="300,364 264,385 264,425 300,404" fill="#F8FAFC"/>
+
+  <!-- Subtle Top Glass Highlight -->
+  <rect width="512" height="256" rx="112" fill="url(#shine)"/>
+</svg>

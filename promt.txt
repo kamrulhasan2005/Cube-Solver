@@ -1,0 +1,508 @@
+# MASTER PROMPT: BUILD CUBE MASTER
+## Professional 2×2, 3×3, 4×4 & 5×5 Rubik's Cube Solver
+
+Act as a senior full-stack developer, 3D graphics engineer, UI/UX designer, and Rubik's Cube solving algorithm specialist.
+
+Build a complete, professional, fully functional, responsive web application called **CUBE MASTER**.
+
+This must be a real working Rubik's Cube solver, not just a UI prototype or animated demo.
+
+The application must work on both desktop/laptop and mobile browsers.
+
+## 1. MAIN OBJECTIVE
+
+Users can:
+1. Select their Rubik's Cube size: 2×2, 3×3, 4×4, or 5×5.
+2. Enter their currently scrambled cube using manual color selection or camera scanning.
+3. Validate the entered cube configuration.
+4. Generate a correct solution.
+5. Watch the solution through realistic 3D animation.
+6. Follow each move step by step.
+7. Learn how to solve a Rubik's Cube.
+
+The app should be beginner-friendly but also useful for experienced speedcubers.
+
+## 2. SUPPORTED CUBE SIZES
+
+Support four cube types:
+
+- 2×2 Pocket Cube
+- 3×3 Standard Rubik's Cube
+- 4×4 Rubik's Revenge
+- 5×5 Professor's Cube
+
+Each cube must have its own correct state representation, validation system, and solving algorithm.
+
+Do not implement a 3×3 solver and pretend it supports all other sizes.
+
+## 3. HOME DASHBOARD
+
+Create an attractive premium homepage.
+
+Include:
+- Application logo and CUBE MASTER branding.
+- Interactive 3D Rubik's Cube.
+- Start Solving button.
+- Cube size selector.
+- Camera Scan option.
+- Manual Input option.
+- Beginner Tutorial.
+- Practice Mode.
+- Scramble Generator.
+- Timer.
+- Solve History.
+- Settings.
+
+Use smooth animations and professional transitions.
+
+## 4. CUBE INPUT SYSTEM
+
+Provide two input methods.
+
+### A. Manual Color Input
+
+Display a 3D cube and six individual face grids.
+
+Color palette:
+- White
+- Yellow
+- Red
+- Orange
+- Blue
+- Green
+
+The grid dimensions must automatically change according to cube size.
+
+Examples:
+- 2×2: 4 cells per face.
+- 3×3: 9 cells per face.
+- 4×4: 16 cells per face.
+- 5×5: 25 cells per face.
+
+Requirements:
+- Select a color and click individual cells to paint them.
+- Allow changing colors.
+- Rotate the 3D cube.
+- Show the six faces clearly.
+- Reset individual faces.
+- Reset the complete cube.
+- Provide Undo and Redo.
+- Display color counts.
+- Provide Clear and Validate buttons.
+
+Automatically maintain correct center and orientation rules where applicable.
+
+### B. Camera Scanning
+
+Implement camera-based cube scanning.
+
+Features:
+- Request camera permission.
+- Guide users to scan each face individually.
+- Show a scanning overlay.
+- Detect the individual colored stickers.
+- Display detected colors in a grid.
+- Allow manual correction before confirmation.
+- Guide the user through all six faces.
+- Validate the complete scanned cube.
+
+Also allow uploading cube face photos as an alternative.
+
+Do not claim that scanning is successful unless the colors have actually been detected and validated.
+
+If camera access is unavailable, provide manual input as a fallback.
+
+## 5. CUBE VALIDATION ENGINE
+
+This is extremely important.
+
+Before solving, validate:
+- Correct number of stickers.
+- Correct color counts.
+- Valid center colors.
+- Correct color arrangement.
+- Legal cube state.
+- Cube orientation and parity constraints.
+- Duplicate or impossible configurations.
+
+Display helpful error messages.
+
+Example:
+"Your cube configuration appears invalid. Please check the Blue and Green faces."
+
+Never generate a fake solution for an invalid cube.
+
+## 6. REAL SOLVING ENGINE
+
+Implement genuine solving algorithms.
+
+### 2×2 Solver
+Use a reliable 2×2 solving algorithm with correct corner permutation and orientation handling.
+
+### 3×3 Solver
+Use a reliable 3×3 solving engine such as Kociemba's two-phase algorithm or another proven implementation.
+
+Support:
+- Beginner method.
+- Advanced solving.
+- Efficient solution generation.
+
+### 4×4 Solver
+Use a genuine 4×4 solving algorithm.
+
+Support:
+- Reduction method.
+- Centers.
+- Edge pairing.
+- 3×3 stage.
+- Parity handling.
+
+### 5×5 Solver
+Implement a genuine 5×5 solving algorithm.
+
+Support:
+- Center building.
+- Edge pairing.
+- Reduction.
+- 3×3 stage.
+- Parity handling.
+
+IMPORTANT:
+Use established, tested solver libraries where suitable. Research and verify library compatibility before integration.
+
+If a reliable solver is not available for a cube size, do not pretend it works. Implement the solver properly or clearly mark the feature as unavailable.
+
+## 7. REALISTIC 3D CUBE ENGINE
+
+Use Three.js or React Three Fiber.
+
+Create a realistic interactive 3D Rubik's Cube.
+
+Requirements:
+- Individual movable cubelets.
+- Correct sticker colors.
+- Realistic rotation animations.
+- Mouse and touch interaction.
+- Rotate the entire cube.
+- Zoom in and out.
+- Responsive rendering.
+- Smooth transitions.
+- Accurate face turns.
+
+The cube must visually match the actual cube state.
+
+## 8. STEP-BY-STEP SOLUTION
+
+After generating a solution, show:
+
+- Total number of moves.
+- Estimated solving difficulty.
+- Move sequence.
+- Current step.
+- Remaining moves.
+- Solution progress.
+
+Example notation:
+
+R = Right clockwise
+R' = Right counterclockwise
+R2 = Right 180 degrees
+
+L, L', L2
+U, U', U2
+D, D', D2
+F, F', F2
+B, B', B2
+
+For every move:
+
+1. Highlight the face to turn.
+2. Animate the correct rotation.
+3. Display the move notation.
+4. Explain the movement in simple language.
+5. Update the 3D cube.
+6. Highlight the next move.
+
+Controls:
+- Play
+- Pause
+- Previous
+- Next
+- Restart
+- Speed control
+
+Provide both:
+- Visual 3D animation.
+- Written step-by-step instructions.
+
+The user must be able to follow the solution while physically rotating their real cube.
+
+## 9. SOLUTION MODES
+
+Provide three options:
+
+### Beginner Mode
+Simple explanations and easy-to-understand solving steps.
+
+### Advanced Mode
+Efficient solving with fewer moves and advanced techniques.
+
+### Auto Mode
+Automatically select an appropriate solving strategy.
+
+For 3×3, introduce beginner CFOP learning:
+- Cross
+- F2L
+- OLL
+- PLL
+
+Do not display CFOP as a fully implemented solver unless the algorithm actually supports it.
+
+## 10. MINIMUM MOVES / BEST SOLUTION
+
+Provide two separate concepts:
+
+- Fast Solution: prioritize solving speed.
+- Fewest Moves: prioritize solution length.
+
+Do not claim mathematically optimal solutions unless the solver guarantees optimality.
+
+Show:
+- Number of moves.
+- Algorithm type.
+- Solution comparison.
+- Estimated difficulty.
+
+## 11. SCRAMBLE GENERATOR
+
+Allow users to generate random scrambles.
+
+Features:
+- Select cube size.
+- Generate new scramble.
+- Display scramble notation.
+- Animate the scramble on the 3D cube.
+- Copy scramble.
+- Reset cube.
+- Generate multiple scrambles.
+
+Use valid random-state scrambling methods where supported.
+
+## 12. TIMER
+
+Build a professional speedcubing timer.
+
+Features:
+- Spacebar to start/stop on desktop.
+- Touch controls on mobile.
+- Inspection time option.
+- Automatic timing.
+- Reset.
+- Best time.
+- Average of 5.
+- Average of 12.
+- Solve history.
+- Cube-size-specific statistics.
+
+Display times in a clean professional format.
+
+## 13. PRACTICE MODE
+
+Create an interactive practice area.
+
+Features:
+- Learn individual moves.
+- Practice R, L, U, D, F, B.
+- Move notation explanations.
+- 3D demonstrations.
+- Beginner lessons.
+- Step-by-step guided exercises.
+- Track learning progress.
+
+## 14. BEGINNER TUTORIAL
+
+Create a complete learning section.
+
+For 2×2, 3×3, 4×4 and 5×5:
+- Explain cube notation.
+- Explain cube parts.
+- Teach basic moves.
+- Provide beginner-friendly instructions.
+- Use 3D visual demonstrations.
+- Include practice exercises.
+
+Start with basic concepts before advanced algorithms.
+
+## 15. SOLVE HISTORY
+
+Save:
+- Date and time.
+- Cube size.
+- Scramble.
+- Solution moves.
+- Solve time.
+- Solving method.
+- Personal best.
+
+Allow:
+- View previous solves.
+- Delete individual records.
+- Clear history.
+- Filter by cube size.
+- View statistics.
+
+Use IndexedDB or local storage for local persistence. Do not require account registration.
+
+## 16. DESIGN AND UI/UX
+
+Design style: Premium Colorful Professional.
+
+Visual direction:
+- Modern gaming-inspired interface.
+- Dark premium dashboard.
+- Colorful 3D Rubik's Cube.
+- Clean typography.
+- Smooth transitions.
+- Professional cards.
+- Subtle gradients.
+- Responsive layouts.
+
+Use a carefully balanced color scheme inspired by actual Rubik's Cube colors.
+
+Avoid clutter.
+
+Provide:
+- Dark mode.
+- Light mode.
+- Bengali language.
+- English language.
+
+All buttons, menus, selectors, and controls must actually work.
+
+## 17. RESPONSIVE DESIGN
+
+Desktop:
+- Large 3D cube viewer.
+- Side-by-side instructions.
+- Full dashboard.
+
+Mobile:
+- Touch-friendly interface.
+- Responsive 3D viewer.
+- Large buttons.
+- Easy face selection.
+- Mobile-friendly camera scanning.
+- Optimized performance.
+
+The application must work in modern Chrome, Edge, Firefox and mobile browsers.
+
+## 18. TECHNOLOGY STACK
+
+Preferred technologies:
+
+Frontend:
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+
+3D:
+- Three.js
+- React Three Fiber where appropriate
+
+State:
+- Zustand or React Context
+
+Storage:
+- IndexedDB / Local Storage
+
+Solver:
+- Proven cube-solving libraries or properly implemented algorithms for each cube size.
+
+Architecture:
+- Modular components.
+- Separate cube-state engine.
+- Separate solving engine.
+- Separate 3D renderer.
+- Separate validation engine.
+- Reusable UI components.
+
+Choose compatible, maintained dependencies.
+
+## 19. IMPORTANT DEVELOPMENT RULES
+
+1. Build a complete working application, not just a landing page.
+2. Do not create fake buttons.
+3. Do not hardcode fake solving results.
+4. Do not use random moves as a substitute for a real solution.
+5. All cube rotations must be mathematically correct.
+6. Keep the 3D state synchronized with the solver state.
+7. Validate all cube configurations.
+8. Test all four cube sizes.
+9. Test invalid cube configurations.
+10. Test every solution by applying the generated moves to the scrambled state and verifying that the final cube is solved.
+11. Handle errors gracefully.
+12. Optimize performance for mobile devices.
+13. Keep the application usable without an account.
+14. Do not require paid APIs for core solving functionality.
+
+## 20. DEVELOPMENT WORKFLOW
+
+Work in phases.
+
+Phase 1:
+Project setup, dashboard, cube selector and UI.
+
+Phase 2:
+Cube state engine and manual color input.
+
+Phase 3:
+3D cube rendering and rotation system.
+
+Phase 4:
+Cube validation.
+
+Phase 5:
+Implement and test the real solving engines for all supported sizes.
+
+Phase 6:
+Step-by-step solution animation.
+
+Phase 7:
+Camera scanning and image upload.
+
+Phase 8:
+Timer, scramble generator and practice mode.
+
+Phase 9:
+Tutorial and solve history.
+
+Phase 10:
+Responsive design, testing and optimization.
+
+After every phase:
+- Run the application.
+- Test functionality.
+- Fix errors.
+- Verify existing features still work.
+
+Do not stop after creating the initial UI. Continue implementing until the core application is functional.
+
+## 21. FINAL QUALITY REQUIREMENTS
+
+The final product should feel like a professional Rubik's Cube application, not a beginner coding project.
+
+The most important priorities are:
+
+1. Correct solving algorithms.
+2. Accurate cube state.
+3. Working 3D animations.
+4. Reliable manual and camera input.
+5. Clear step-by-step instructions.
+6. Excellent mobile and desktop experience.
+
+Start by examining the project directory. If a project already exists, preserve useful existing work. Then create a development plan and implement the application phase by phase.
+
+Do not just explain what you would build. Actually build, run, test and fix the application.
+
+Final application name: CUBE MASTER.
